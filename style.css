@@ -35,3 +35,18 @@ section { max-width: 980px; margin: 0 auto 30px; }
 footer { text-align: center; color: #888; font-size: 14px; padding: 20px; border-top: 1px solid #eee; }
 html { scroll-behavior: smooth; }
 section[id] { scroll-margin-top: 20px; }
+
+/* tables (Dec 2026) */
+.topbar .links a.on { color: #222; font-weight: bold; }
+table.list { width: 100%; max-width: 980px; border-collapse: collapse; margin: 8px auto 28px; font-size: 16px; }
+table.list th { text-align: left; font-family: system-ui, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: .5px; color: #8a5a14; border-bottom: 2px solid #e2d6c3; padding: 6px 10px; }
+table.list td { vertical-align: top; padding: 9px 10px; border-bottom: 1px solid #eee; }
+table.list tbody tr:nth-child(even) { background: #fafafa; }
+table.list tbody tr:hover { background: #f3f7fc; }
+table.yr td:first-child, table.date td:first-child { width: 110px; color: #666; white-space: nowrap; }
+table.tool td:first-child, table.role td:first-child { width: 230px; }
+table.course td:last-child { width: 220px; color: #666; }
+.src { color: #777; font-size: 14px; }
+main > h2:first-child { margin-top: 10px; }
+main > h2, main > h3, main > table { max-width: 980px; margin-left: auto; margin-right: auto; }
+@media (max-width: 760px) { table.yr td:first-child, table.date td:first-child { width: auto; white-space: normal; } .topbar { flex-wrap: wrap; } }
